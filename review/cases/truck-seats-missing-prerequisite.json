@@ -1,0 +1,8 @@
+{
+  "topic": "Truck seats",
+  "setup": "Disposable local Minecraft worlds with the matching loader and only the selected mod dependencies",
+  "exercise": "Mount two test players in the transport truck",
+  "expect": "Driver and passenger occupy separate seats",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
