@@ -23,3 +23,9 @@ Resolve missing mod messages before debugging rendering. Keep existing worlds ou
 List the contents of a locally built jar and locate the model and texture directories.
 
 Compare each reference with the exact case of its packaged filename. Windows may hide local case errors.
+
+## Record a clean startup baseline
+
+Launch a fresh profile with one target module and its dependencies. Stop at the title screen.
+
+Save the loader version and first mod-related error before combining modules.
