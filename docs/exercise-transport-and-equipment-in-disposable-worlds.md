@@ -11,3 +11,9 @@ Verify both stacks and their positions survive reopening.
 Use two local test players to board a stationary truck. Dismount the passenger first.
 
 The driver should remain seated and controls should stay with the expected player.
+
+## Check golem dismount clearance
+
+On flat ground mount a transport golem, jump once, land and dismount.
+
+Verify the rider returns to a walkable location and the camera returns to player height.
