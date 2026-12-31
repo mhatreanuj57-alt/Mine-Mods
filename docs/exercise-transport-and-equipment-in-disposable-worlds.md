@@ -17,3 +17,9 @@ The driver should remain seated and controls should stay with the expected playe
 On flat ground mount a transport golem, jump once, land and dismount.
 
 Verify the rider returns to a walkable location and the camera returns to player height.
+
+## Check Curios equipment visibility
+
+Equip and remove the custom jetpack through the Curios back slot in third-person view.
+
+Check that the model follows the player once and disappears when removed.
