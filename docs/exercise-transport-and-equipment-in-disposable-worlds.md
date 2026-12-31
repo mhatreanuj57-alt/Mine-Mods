@@ -5,3 +5,9 @@
 In a new test world place different items in truck slots 1 and 54. Close and reopen the inventory.
 
 Verify both stacks and their positions survive reopening.
+
+## Check passenger seating
+
+Use two local test players to board a stationary truck. Dismount the passenger first.
+
+The driver should remain seated and controls should stay with the expected player.
