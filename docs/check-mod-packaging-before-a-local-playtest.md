@@ -11,3 +11,9 @@ Use Minecraft 1.20.1 and Forge 47.3 or a compatible later 47.x build for this mo
 Inspect settings.gradle inside the target module before starting a build.
 
 Record the working directory and artifact name. The root project builds the jetpack.
+
+## Check Create dependency resolution
+
+For the missilesnukes module, compare the declared Create dependency against the test profile.
+
+Resolve missing mod messages before debugging rendering. Keep existing worlds out of this check.
