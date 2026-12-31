@@ -5,3 +5,9 @@
 Compare the launcher profile with the Transport Truck requirement in the root README.
 
 Use Minecraft 1.20.1 and Forge 47.3 or a compatible later 47.x build for this module.
+
+## Isolate module builds
+
+Inspect settings.gradle inside the target module before starting a build.
+
+Record the working directory and artifact name. The root project builds the jetpack.
