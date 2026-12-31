@@ -23,3 +23,9 @@ Verify the rider returns to a walkable location and the camera returns to player
 Equip and remove the custom jetpack through the Curios back slot in third-person view.
 
 Check that the model follows the player once and disappears when removed.
+
+## Trace hammer rendering
+
+Use the Runic Titan hammer in a disposable world. Compare the held and thrown states from two camera angles.
+
+Look for duplicate geometry or a lingering model after the throw ends.
